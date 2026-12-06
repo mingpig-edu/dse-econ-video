@@ -101,7 +101,7 @@ dialog.pl::backdrop{background:rgba(20,17,39,.86);backdrop-filter:blur(4px)}
   <span class="tag">DSE 經濟</span>
   <h1>一條片睇明 DSE 經濟</h1>
   <p class="lead">每條片 90 秒左右：香港粵語講解配英文經濟術語，定義與算式均按現行官方課程核對，每部分完結有「截圖溫書」字卡。撳封面放大播放，撳「下載影片」存落裝置。</p>
-  <p class="credit">本網站由 <a href="https://example.com" target="_blank" rel="noopener">你的名字</a> 製作</p>
+  
   <div class="prog"><div class="bar"><i style="width:18%"></i></div><span style="white-space:nowrap">已出 8 / 45 條</span></div>
 </header>
 <main class="band" id="main"></main>
@@ -111,7 +111,7 @@ dialog.pl::backdrop{background:rgba(20,17,39,.86);backdrop-filter:blur(4px)}
     <p>撳封面放大播放；學校網絡封咗 YouTube 就撳「直接播放」。「下載影片」係 720×1280 壓縮版。</p>
   </div>
 </section>
-<footer class="band"><p>一條片睇明 DSE 經濟｜本網站由 <a href="https://example.com" target="_blank" rel="noopener">你的名字</a> 製作</p></footer>
+<footer class="band"><p>一條片睇明 DSE 經濟</p></footer>
 <dialog class="pl" id="pl" aria-label="影片播放">
   <div class="wrap">
     <button class="x" id="plx" aria-label="關閉">✕</button>
@@ -123,7 +123,7 @@ dialog.pl::backdrop{background:rgba(20,17,39,.86);backdrop-filter:blur(4px)}
 <button class="top" id="top" aria-label="回到頁頂">↑</button>
 <script>
 {
-const VIDS=[{"n": 1, "file": "001_a1_opportunity_cost", "title": "稀少性與機會成本", "code": "A1", "fmt": "常見錯誤", "ch": "Topic A：基本經濟概念", "yt": "", "dur": 101, "mb": 3.5}, {"n": 2, "file": "002_a2_free_vs_econ_goods", "title": "免費 vs 經濟物品", "code": "A2", "fmt": "比較對決", "ch": "Topic A：基本經濟概念", "yt": "", "dur": 93, "mb": 3.4}, {"n": 3, "file": "003_a3_pos_vs_norm", "title": "實證 vs 規範陳述", "code": "A3", "fmt": "比較對決", "ch": "Topic A：基本經濟概念", "yt": "", "dur": 98, "mb": 3.4}, {"n": 4, "file": "004_b1_prod_and_dol", "title": "生產類別與分工", "code": "B1", "fmt": "概念三幕", "ch": "Topic B：廠商與生產", "yt": "", "dur": 102, "mb": 3.4}, {"n": 5, "file": "005_b2_factors_and_mobility", "title": "生產要素與流動性", "code": "B2", "fmt": "概念三幕", "ch": "Topic B：廠商與生產", "yt": "", "dur": 101, "mb": 3.5}, {"n": 6, "file": "006_b3_business_ownership", "title": "企業擁有權形式", "code": "B3", "fmt": "比較對決", "ch": "Topic B：廠商與生產", "yt": "", "dur": 100, "mb": 3.5}, {"n": 7, "file": "007_b4_diminishing_returns", "title": "邊際報酬遞減定律", "code": "B4", "fmt": "60 秒例題", "ch": "Topic B：廠商與生產", "yt": "", "dur": 101, "mb": 3.3}, {"n": 8, "file": "008_b5_costs_and_profit", "title": "短期成本與 P = MC", "code": "B5", "fmt": "公式拆解", "ch": "Topic B：廠商與生產", "yt": "", "dur": 103, "mb": 3.4}];
+const VIDS=[{"n": 1, "file": "001_a1_opportunity_cost", "title": "稀少性與機會成本", "code": "A1", "fmt": "常見錯誤", "ch": "Topic A：基本經濟概念", "yt": "N231fiwe4Us", "dur": 101, "mb": 3.5}, {"n": 2, "file": "002_a2_free_vs_econ_goods", "title": "免費 vs 經濟物品", "code": "A2", "fmt": "比較對決", "ch": "Topic A：基本經濟概念", "yt": "fzXOG7f0t-Y", "dur": 93, "mb": 3.4}, {"n": 3, "file": "003_a3_pos_vs_norm", "title": "實證 vs 規範陳述", "code": "A3", "fmt": "比較對決", "ch": "Topic A：基本經濟概念", "yt": "3Hh2epVwDeI", "dur": 98, "mb": 3.4}, {"n": 4, "file": "004_b1_prod_and_dol", "title": "生產類別與分工", "code": "B1", "fmt": "概念三幕", "ch": "Topic B：廠商與生產", "yt": "F9gdxMnYfQo", "dur": 102, "mb": 3.4}, {"n": 5, "file": "005_b2_factors_and_mobility", "title": "生產要素與流動性", "code": "B2", "fmt": "概念三幕", "ch": "Topic B：廠商與生產", "yt": "JlPjaM6DNsg", "dur": 101, "mb": 3.5}, {"n": 6, "file": "006_b3_business_ownership", "title": "企業擁有權形式", "code": "B3", "fmt": "比較對決", "ch": "Topic B：廠商與生產", "yt": "pu4cPy0Z_SE", "dur": 100, "mb": 3.5}, {"n": 7, "file": "007_b4_diminishing_returns", "title": "邊際報酬遞減定律", "code": "B4", "fmt": "60 秒例題", "ch": "Topic B：廠商與生產", "yt": "CfBn1Mn4uw8", "dur": 101, "mb": 3.3}, {"n": 8, "file": "008_b5_costs_and_profit", "title": "短期成本與 P = MC", "code": "B5", "fmt": "公式拆解", "ch": "Topic B：廠商與生產", "yt": "RejGUVSaE38", "dur": 103, "mb": 3.4}];
 const mmss=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 const main=document.getElementById("main");
 const SHORT={};
